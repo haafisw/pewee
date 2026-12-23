@@ -1,4 +1,9 @@
-<p align="center"><img src="icon.png" width="128" alt="Pewee icon"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="showcase-dark.png">
+    <img src="showcase-light.png" width="420" alt="Pewee's icon: a pastel bird">
+  </picture>
+</p>
 <h1 align="center">Pewee</h1>
 <p align="center">A small, light web browser for the Mac.</p>
 
@@ -6,6 +11,8 @@ Pewee uses WebKit, the engine already in macOS. Tabs you leave go to sleep, so m
 
 - **Idle tabs sleep after 5 minutes**, and Pewee aims to keep at most 8 pages loaded. Both can be changed in Settings › Tabs. Pinned tabs, and tabs playing sound or holding typed text, stay awake.
 - **Measured once, with 12 Wikipedia pages open:** 758 MB with all 12 awake, 182 MB about six minutes later with one awake.
+- **Put Other Tabs to Sleep:** one click on the moon puts the tabs you're not using to sleep. Tabs playing sound, on a call, downloading or holding typed text stay awake. With six heavy test pages open, one of them playing sound, it took Pewee from 874 MB to 350 MB (one run).
+- **A built-in ad and tracker blocker.**
 - **No account needed.**
 
 ## Download
